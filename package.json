@@ -1,7 +1,7 @@
 {
   "name": "ptd-cli",
-  "version": "1.0.0",
-  "description": "Convert a project folder into a single text document for AI context.",
+  "version": "1.1.0",
+  "description": "Convert project folders into a single text document for AI context.",
   "type": "module",
   "bin": {
     "ptd": "bin/ptd.mjs"
@@ -9,6 +9,9 @@
   "files": [
     "bin"
   ],
+  "dependencies": {
+    "ignore": "^7.0.16"
+  },
   "engines": {
     "node": ">=18"
   },
